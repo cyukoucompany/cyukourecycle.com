@@ -841,7 +841,12 @@ font-size: 1.8vw;
   background-color: #B4D43B;
 }
 
-
+p.setumei_r{
+padding: 0.25em 0.5em;/*上下 左右の余白*/
+  color: #494949;/*文字色*/
+  background: transparent;/*背景透明に*/
+  border-left: solid 5px #B4D43B;/*左線*/
+}
 
 .wrap {
 	display: flex;
